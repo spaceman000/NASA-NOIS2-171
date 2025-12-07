@@ -117,7 +117,7 @@ treelib==1.6.1
 tzdata==2022.1
 tzlocal==4.2
 unicodecsv==0.14.1
-urllib3==1.26.7
+urllib3==2.6.0
 validators==0.19.0
 webencodings==0.5.1
 widgetsnbextension==3.5.1
